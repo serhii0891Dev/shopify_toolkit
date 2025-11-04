@@ -145,15 +145,6 @@ using ActiveRecord.
 
 > Note: To use it with `bundle exec`, sqlite3 must be included in the project’s bundle
 
-```shell
-shopify-toolkit analyze products-result.csv --force-import
-==> Importing products-result.csv into /var/folders/hn/z7b7s1kj3js4k7_qk3lj27kr0000gn/T/shopify-toolkit-analyze-products_result_csv.sqlite3
--- create_table(:results, {:force=>true})
-   -> 0.0181s
--- add_index(:results, :import_result)
-   -> 0.0028s
-........................
-==> Starting console for products-result.csv
 >> comments
 =>
 ["UPDATE: Found by Handle | Assuming MERGE for Variant Command | Assuming MERGE for Tags Command | Variants updated by SKU: 1",
@@ -176,10 +167,6 @@ shopify-toolkit analyze products-result.csv --force-import
 After checking out the repo, run `bin/setup` to install dependencies. Then, run `rake test` to run the tests. You can also run `bin/console` for an interactive prompt that will allow you to experiment.
 
 To install this gem onto your local machine, run `bundle exec rake install`. To release a new version, update the version number in `version.rb`, and then run `bundle exec rake release`, which will create a git tag for the version, push git commits and the created tag, and push the `.gem` file to [rubygems.org](https://rubygems.org).
-
-## Contributing
-
-Bug reports and pull requests are welcome on GitHub at https://github.com/nebulab/shopify_toolkit.
 
 ## License
 
